@@ -1,0 +1,17 @@
+export const BLOG_CATEGORIES = [
+  "General",
+  "Technology",
+  "Design",
+  "Tutorial",
+  "Business",
+  "Lifestyle",
+  "Travel",
+  "Food",
+  "Personal",
+  "Science",
+  "Health",
+  "Finance",
+  "Photography",
+  "Culture",
+  "Other",
+];
